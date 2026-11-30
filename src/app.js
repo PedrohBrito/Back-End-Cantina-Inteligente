@@ -1,6 +1,12 @@
 const express = require("express");
 const cors = require("cors");
 
+const authRoutes = require("./routes/authRoutes");
+const usuarioRoutes = require("./routes/usuarioRoutes");
+const categoriaRoutes = require("./routes/categoriaRoutes");
+const produtoRoutes = require("./routes/produtoRoutes");
+const pedidoRoutes = require("./routes/pedidoRoutes");
+
 const app = express();
 
 app.use(cors());
@@ -12,5 +18,10 @@ app.get("/", (req, res) => {
   });
 });
 
+app.use("/auth", authRoutes);
+app.use("/usuarios", usuarioRoutes);
+app.use("/categorias", categoriaRoutes);
+app.use("/produtos", produtoRoutes);
+app.use("/pedidos", pedidoRoutes);
 
 module.exports = app;
