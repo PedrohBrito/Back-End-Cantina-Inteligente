@@ -7,7 +7,7 @@ VALUES
   '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy',
   'ADMIN'
 );
-INSERT INTO usuarios (nome, email, senha_hash, tipo)
+INSERT INTO alunos (nome, email, senha_hash, tipo)
 VALUES
 (
   'Aluno Teste',
