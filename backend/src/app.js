@@ -1,9 +1,6 @@
-
 const express = require("express");
 const cors = require("cors");
 const pool = require("./config/database");
-
-require("dotenv").config();
 
 const app = express();
 
@@ -35,8 +32,4 @@ app.get("/teste-banco", async (req, res) => {
   }
 });
 
-const PORT = 3000;
-
-app.listen(PORT, () => {
-  console.log(`Servidor rodando na porta ${PORT}`);
-});
+module.exports = app;
