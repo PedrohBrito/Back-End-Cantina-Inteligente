@@ -1,6 +1,5 @@
 const pool = require("../config/database");
 
-
 async function perfil(req, res) {
   try {
     const resultado = await pool.query(
@@ -13,7 +12,6 @@ async function perfil(req, res) {
   }
 }
 
-
 async function listarTodos(req, res) {
   try {
     const resultado = await pool.query(
@@ -24,6 +22,5 @@ async function listarTodos(req, res) {
     return res.status(500).json({ erro: "Erro ao listar usuários." });
   }
 }
-
 
 module.exports = { perfil, listarTodos };
