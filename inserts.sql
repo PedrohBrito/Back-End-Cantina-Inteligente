@@ -33,3 +33,15 @@ VALUES
 ('Refrigerante', 'Lata 350ml', 6.00, TRUE, 2),
 ('Brownie', 'Brownie de chocolate', 8.00, TRUE, 3),
 ('Combo Lanche', 'X-Burguer com refrigerante', 16.00, TRUE, 4);
+
+INSERT INTO opcao_pao (nome, descricao, disponivel, preco)
+VALUES
+('Pão de Forma', 'Pão de forma tradicional', TRUE, 1.50),
+('Pão Integral', 'Pão integral saudável', TRUE, 1.70),
+('Pão Francês', 'Pão francês crocante', TRUE, 1.30);
+
+INSERT INTO opcao_adicionais (nome, descricao, disponivel, preco)
+VALUES
+('Queijo Extra', 'Adicione mais queijo ao seu lanche', TRUE, 2.00),
+('Bacon', 'Adicione bacon crocante ao seu lanche', TRUE, 2.50),
+('Molho Especial', 'Molho especial da casa', TRUE, 1.00);
